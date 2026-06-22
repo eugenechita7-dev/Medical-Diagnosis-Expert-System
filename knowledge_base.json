@@ -1,0 +1,54 @@
+{
+  "rules": [
+    {
+      "rule_name": "Rule 1: Severe Infection / Flu",
+      "conditions": {
+        "temperature": "very high",
+        "cough": "yes",
+        "headache": "yes",
+        "fatigue": "yes"
+      },
+      "diagnosis": "Symptoms point toward a severe flu or viral infection. Please rest, stay hydrated, and consult a doctor if symptoms worsen."
+    },
+    {
+      "rule_name": "Rule 2: Common Cold",
+      "conditions": {
+        "temperature": "high",
+        "cough": "yes",
+        "headache": "no",
+        "fatigue": "yes"
+      },
+      "diagnosis": "Mild fever, cough, and fatigue strongly suggest a common cold. Get plenty of rest and drink warm fluids."
+    },
+    {
+      "rule_name": "Rule 3: Migraine or Tension Headache",
+      "conditions": {
+        "temperature": "normal",
+        "cough": "no",
+        "headache": "yes",
+        "fatigue": "yes"
+      },
+      "diagnosis": "Headache and fatigue with a normal temperature usually indicate exhaustion, stress, or a tension headache. Consider resting in a dark room."
+    },
+    {
+      "rule_name": "Rule 4: General Fatigue",
+      "conditions": {
+        "temperature": "normal",
+        "cough": "no",
+        "headache": "no",
+        "fatigue": "yes"
+      },
+      "diagnosis": "Isolated fatigue without fever or respiratory symptoms. You might just be overworked or lacking sleep. Ensure you get 7-8 hours of rest."
+    },
+    {
+      "rule_name": "Rule 5: No Apparent Illness",
+      "conditions": {
+        "temperature": "normal",
+        "cough": "no",
+        "headache": "no",
+        "fatigue": "no"
+      },
+      "diagnosis": "All vital indicators entered are normal. You appear to be in good health!"
+    }
+  ]
+}
